@@ -6,16 +6,16 @@
 ---
 
 ## 目录 (Contents)
-- [一、$\alpha$-氨基酸的通式几何构型与立体异构 (General Architecture & Stereochemistry)](#一alpha-氨基酸的通式几何构型与立体异构)
+- [一、$`\alpha`$-氨基酸的通式几何构型与立体异构 (General Architecture & Stereochemistry)](#一alpha-氨基酸的通式几何构型与立体异构)
 - [二、20 种标准氨基酸的侧链理化分类与结构功能特性 (Classification & Properties of the 20 Amino Acids)](#二20-种标准氨基酸的侧链理化分类与结构功能特性)
-- [三、氨基酸的两性解离与等电点 ($pI$) 严密数学推导 (Acid-Base Properties & Isoelectric Point)](#三氨基酸的两性解离与等电点-pi-严密数学推导)
+- [三、氨基酸的两性解离与等电点 ($`pI`$) 严密数学推导 (Acid-Base Properties & Isoelectric Point)](#三氨基酸的两性解离与等电点-pi-严密数学推导)
 - [四、非标准氨基酸、翻译后修饰与神经激素前体 (Uncommon Amino Acids & Bioactive Derivatives)](#四非标准氨基酸翻译后修饰与神经激素前体)
 - [五、氨基酸特征化学反应与测序标记原理 (Chemical Reactions: Ninhydrin, Sanger & Edman)](#五氨基酸特征化学反应与测序标记原理)
 - [六、核心考点总结与复习思考题 (Take-Home Concepts & Review Questions)](#六核心考点总结与复习思考题)
 
 ---
 
-## 一、$\alpha$-氨基酸的通式几何构型与立体异构
+## 一、$`\alpha`$-氨基酸的通式几何构型与立体异构
 
 蛋白质是生命表型的主要执行者，其基本构件为 **$\alpha$-氨基酸 ($\alpha$-Amino Acids)**。
 
@@ -28,7 +28,7 @@ flowchart TD
 ```
 
 ### 1. 结构通式与手性中心
-- 在除**甘氨酸 (Glycine, R = -H)** 之外的其余 19 种天然氨基酸中，$\alpha$-碳原子共价连接 4 个彼此不同的化学基团，构成**手性中心 (Chiral Center)**，具有旋光对映异构体（Enantiomers）。
+- 在除**甘氨酸 (Glycine, R = -H)** 之外的其余 19 种天然氨基酸中，$`\alpha`$-碳原子共价连接 4 个彼此不同的化学基团，构成**手性中心 (Chiral Center)**，具有旋光对映异构体（Enantiomers）。
 
 ### 2. D/L 立体构型命名系统
 - **费歇尔投影比对法**：以 L-甘油醛为立体化学绝对构型参照物。将氧化态最高的 $\alpha$-羧基置于投影式顶端，主链碳垂直排列：
@@ -44,11 +44,11 @@ flowchart TD
 
 | 侧链类别 | 氨基酸名称（中/英） | 符号代码 | 侧链结构特征与解离常数 ($pK_R$) | 生化功能与空间折叠角色 |
 | :--- | :--- | :--- | :--- | :--- |
-| **非极性疏水脂肪族 (Nonpolar Aliphatic)** | 甘氨酸 (Glycine)<br>丙氨酸 (Alanine)<br>缬氨酸 (Valine)<br>亮氨酸 (Leucine)<br>异亮氨酸 (Isoleucine)<br>甲硫氨酸 (Methionine)<br>脯氨酸 (Proline) | **Gly (G)**<br>**Ala (A)**<br>**Val (V)**<br>**Leu (L)**<br>**Ile (I)**<br>**Met (M)**<br>**Pro (P)** | -H（无手性）<br>-$CH_3$<br>-$CH(CH_3)_2$<br>-$CH_2CH(CH_3)_2$<br>-$CH(CH_3)CH_2CH_3$（含第二手性碳）<br>-$CH_2CH_2\text{-S-}CH_3$（非极性硫醚）<br>亚氨基酸（侧链与主链氨基环化成五元吡咯环） | 驱动**疏水塌缩**形成蛋白质内部疏水核心；**Gly** 空间位阻最小，允许主链极高自由度折叠；**Pro** 刚性环限制二面角，常作为 $\alpha$-螺旋的“破坏者 (Helix Breaker)”与 $\beta$-转角转折点。 |
-| **芳香族 (Aromatic)** | 苯丙氨酸 (Phenylalanine)<br>酪氨酸 (Tyrosine)<br>色氨酸 (Tryptophan) | **Phe (F)**<br>**Tyr (Y)**<br>**Trp (W)** | 苄基芳香环<br>对羟基苯基（酚羟基，$pK_R = 10.07$）<br>双环吲哚环（含弱极性 -NH-） | 疏水堆积；**Trp 与 Tyr 在 280 nm 处具有特征性强紫外吸收**（摩尔吸光系数 $\varepsilon_{Trp} > \varepsilon_{Tyr} \gg \varepsilon_{Phe}$），为蛋白质微量紫外定量的物理基础；**Tyr 酚羟基可发生磷酸化信号调控**。 |
-| **极性不带电荷 (Polar Uncharged)** | 丝氨酸 (Serine)<br>苏氨酸 (Threonine)<br>半胱氨酸 (Cysteine)<br>天冬酰胺 (Asparagine)<br>谷氨酰胺 (Glutamine) | **Ser (S)**<br>**Thr (T)**<br>**Cys (C)**<br>**Asn (N)**<br>**Gln (Q)** | 伯醇羟基 (-$CH_2OH$)<br>仲醇羟基（含第二手性碳）<br>巯基 (-$CH_2SH, pK_R = 8.18$)<br>酰胺基 (-$CH_2CONH_2$)<br>酰胺基 (-$CH_2CH_2CONH_2$) | 侧链富含氢键供受体，暴露于球蛋白表面；**Ser/Thr 羟基是真核生物激酶磷酸化的最主要靶点**；**两个 Cys 侧链巯基氧化共价交联形成二硫键 (Disulfide Bond / Cystine)**，稳定分泌蛋白胞外空间构象。 |
-| **带正电荷碱性 (Positively Charged / Basic)** | 赖氨酸 (Lysine)<br>精氨酸 (Arginine)<br>组氨酸 (Histidine) | **Lys (K)**<br>**Arg (R)**<br>**His (H)** | 丁基伯胺（$\varepsilon$-氨基，$pK_R = 10.53$）<br>丙基胍基（$pK_R = 12.48$）<br>咪唑环（$pK_R = 6.00$） | 生理 pH 下 **Lys 与 Arg 呈完全质子化正电态**，介导与带负电核酸（组蛋白与 DNA）的强电荷引力；**His 咪唑基 $pK_R \approx 6.0$ 极近生理 pH**，质子解离处于两可状态，**是酶活性中心最通用的酸碱亲核/亲电催化中继站**。 |
-| **带负电荷酸性 (Negatively Charged / Acidic)** | 天冬氨酸 (Aspartate)<br>谷氨酸 (Glutamate) | **Asp (D)**<br>**Glu (E)** | $\beta$-羧基（$pK_R = 3.65$）<br>$\gamma$-羧基（$pK_R = 4.25$） | 在生理 pH 下侧链羧基完全脱质子化带净负电荷；作为金属阳离子（如 $Mg^{2+}, Ca^{2+}$）的经典配位螯合基团。 |
+| **非极性疏水脂肪族 (Nonpolar Aliphatic)** | 甘氨酸 (Glycine)<br>丙氨酸 (Alanine)<br>缬氨酸 (Valine)<br>亮氨酸 (Leucine)<br>异亮氨酸 (Isoleucine)<br>甲硫氨酸 (Methionine)<br>脯氨酸 (Proline) | **Gly (G)**<br>**Ala (A)**<br>**Val (V)**<br>**Leu (L)**<br>**Ile (I)**<br>**Met (M)**<br>**Pro (P)** | -H（无手性）<br>-$`CH_3`$<br>-$`CH(CH_3)_2`$<br>-$`CH_2CH(CH_3)_2`$<br>-$`CH(CH_3)CH_2CH_3`$（含第二手性碳）<br>-$`CH_2CH_2\text{-S-}CH_3`$（非极性硫醚）<br>亚氨基酸（侧链与主链氨基环化成五元吡咯环） | 驱动**疏水塌缩**形成蛋白质内部疏水核心；**Gly** 空间位阻最小，允许主链极高自由度折叠；**Pro** 刚性环限制二面角，常作为 $\alpha$-螺旋的“破坏者 (Helix Breaker)”与 $\beta$-转角转折点。 |
+| **芳香族 (Aromatic)** | 苯丙氨酸 (Phenylalanine)<br>酪氨酸 (Tyrosine)<br>色氨酸 (Tryptophan) | **Phe (F)**<br>**Tyr (Y)**<br>**Trp (W)** | 苄基芳香环<br>对羟基苯基（酚羟基，$`pK_R = 10.07`$）<br>双环吲哚环（含弱极性 -NH-） | 疏水堆积；**Trp 与 Tyr 在 280 nm 处具有特征性强紫外吸收**（摩尔吸光系数 $`\varepsilon_{Trp} > \varepsilon_{Tyr} \gg \varepsilon_{Phe}`$），为蛋白质微量紫外定量的物理基础；**Tyr 酚羟基可发生磷酸化信号调控**。 |
+| **极性不带电荷 (Polar Uncharged)** | 丝氨酸 (Serine)<br>苏氨酸 (Threonine)<br>半胱氨酸 (Cysteine)<br>天冬酰胺 (Asparagine)<br>谷氨酰胺 (Glutamine) | **Ser (S)**<br>**Thr (T)**<br>**Cys (C)**<br>**Asn (N)**<br>**Gln (Q)** | 伯醇羟基 (-$`CH_2OH`$)<br>仲醇羟基（含第二手性碳）<br>巯基 (-$`CH_2SH, pK_R = 8.18`$)<br>酰胺基 (-$`CH_2CONH_2`$)<br>酰胺基 (-$`CH_2CH_2CONH_2`$) | 侧链富含氢键供受体，暴露于球蛋白表面；**Ser/Thr 羟基是真核生物激酶磷酸化的最主要靶点**；**两个 Cys 侧链巯基氧化共价交联形成二硫键 (Disulfide Bond / Cystine)**，稳定分泌蛋白胞外空间构象。 |
+| **带正电荷碱性 (Positively Charged / Basic)** | 赖氨酸 (Lysine)<br>精氨酸 (Arginine)<br>组氨酸 (Histidine) | **Lys (K)**<br>**Arg (R)**<br>**His (H)** | 丁基伯胺（$`\varepsilon`$-氨基，$`pK_R = 10.53`$）<br>丙基胍基（$`pK_R = 12.48`$）<br>咪唑环（$`pK_R = 6.00`$） | 生理 pH 下 **Lys 与 Arg 呈完全质子化正电态**，介导与带负电核酸（组蛋白与 DNA）的强电荷引力；**His 咪唑基 $`pK_R \approx 6.0`$ 极近生理 pH**，质子解离处于两可状态，**是酶活性中心最通用的酸碱亲核/亲电催化中继站**。 |
+| **带负电荷酸性 (Negatively Charged / Acidic)** | 天冬氨酸 (Aspartate)<br>谷氨酸 (Glutamate) | **Asp (D)**<br>**Glu (E)** | $\beta$-羧基（$`pK_R = 3.65`$）<br>$\gamma$-羧基（$`pK_R = 4.25`$） | 在生理 pH 下侧链羧基完全脱质子化带净负电荷；作为金属阳离子（如 $Mg^{2+}, Ca^{2+}$）的经典配位螯合基团。 |
 
 ---
 
@@ -64,21 +64,32 @@ flowchart LR
 
 ### 1. 简单二元氨基酸等电点公式推导
 - **反应式与解离平衡常数**：
+
   $$H_2A^+ \overset{K_1}{\rightleftharpoons} HA^0 + H^+ \quad \implies \quad K_1 = \frac{[HA^0][H^+]}{[H_2A^+]}$$
+
   $$HA^0 \overset{K_2}{\rightleftharpoons} A^- + H^+ \quad \implies \quad K_2 = \frac{[A^-][H^+]}{[HA^0]}$$
-- **等电点定义**：体系中净电荷为零的宏观状态，即带正电阳离子浓度严格等于带负电阴离子浓度：$[H_2A^+] = [A^-]$。
+
+- **等电点定义**：体系中净电荷为零的宏观状态，即带正电阳离子浓度严格等于带负电阴离子浓度：$`[H_2A^+] = [A^-]`$。
   由平衡方程代入：
+
   $$[H_2A^+] = \frac{[HA^0][H^+]}{K_1}, \quad [A^-] = \frac{K_2 [HA^0]}{[H^+]}$$
+
   令两者相等：
+
   $$\frac{[HA^0][H^+]}{K_1} = \frac{K_2 [HA^0]}{[H^+]} \quad \implies \quad [H^+]^2 = K_1 K_2$$
+
   两边取负对数，导出著名的等电点计算方程：
+
   $$pI = \frac{pK_1 + pK_2}{2}$$
 
 ### 2. 含解离侧链（三元）氨基酸的等电点通用法则
 **法则**：寻找使分子处于净电荷为零（兼性离子形态）两侧的两个 $pK_a$ 值相加除以 2：
 - **酸性氨基酸 (Asp, Glu)**：中性分子存在于脱去 $\alpha\text{-COOH}$ 后、脱去侧链 $\beta/\gamma\text{-COOH}$ 前。
+
   $$pI = \frac{pK_{\alpha\text{-COOH}} + pK_R}{2} \quad (\text{Asp: } pI = \frac{1.88 + 3.65}{2} = 2.77)$$
+
 - **碱性氨基酸 (Arg, Lys, His)**：中性分子存在于脱去 $\alpha\text{-NH}_3^+$ 后、脱去侧链氨基/胍基前。
+
   $$pI = \frac{pK_{\alpha\text{-NH}_3^+} + pK_R}{2} \quad (\text{Arg: } pI = \frac{9.04 + 12.48}{2} = 10.76)$$
 
 ---
@@ -90,7 +101,7 @@ flowchart LR
 1. **第 21 种：硒半胱氨酸 (Selenocysteine, Sec, U)**：
    - 结构为半胱氨酸的硫原子被**硒 (Se)** 取代；
    - **编码机制**：mRNA 上的通用终止密码子 **UGA**。在 mRNA $3'$ 非翻译区存在的特定发夹结构——**SECIS 元件 (Selenocysteine Insertion Sequence)** 诱导下，专一性招募特殊 elongation factor，将 UGA 重新定义为 Sec。
-   - **催化优势**：$pK_R \approx 5.2$（远低于 Cys 的 8.2），在生理中性 pH 下几乎 $100\%$ 处于离子化硒醇负离子状态，亲核催化能力比半胱氨酸强数百倍（如谷胱甘肽过氧化物酶 GPX 活性中心）。
+   - **催化优势**：$`pK_R \approx 5.2`$（远低于 Cys 的 8.2），在生理中性 pH 下几乎 $100\%$ 处于离子化硒醇负离子状态，亲核催化能力比半胱氨酸强数百倍（如谷胱甘肽过氧化物酶 GPX 活性中心）。
 2. **第 22 种：吡咯赖氨酸 (Pyrrolysine, Pyl, O)**：
    - 赖氨酸的 $\varepsilon$-氨基与吡咯烷环衍生物形成酰胺连接；
    - 编码机制：古菌与特定产甲烷细菌中，由终止密码子 **UAG** 结合特异 PYLIS 序列翻译插入。
@@ -120,8 +131,10 @@ flowchart TD
   - 仲胺脯氨酸 (Proline)：无法释放游离氨，缩合生成**黄色产物**，吸收峰在 **$440\ \text{nm}$**。
 
 ### 2. 范斯莱克反应 (Van Slyke Reaction)
-- 氨基酸与亚硝酸 ($\text{HNO}_2$) 反应，$\alpha$-氨基被特异性定量转化为游离氮气：
+- 氨基酸与亚硝酸 ($\text{HNO}_2$) 反应，$`\alpha`$-氨基被特异性定量转化为游离氮气：
+
   $$\text{R-CH(NH}_2\text{)-COOH} + \text{HNO}_2 \longrightarrow \text{R-CH(OH)-COOH} + \text{N}_2\uparrow + \text{H}_2\text{O}$$
+
 - 早期通过测量释放的气体体积实现氨基氮的精密化学定量。
 
 ### 3. N-端标记测序化学：桑格反应 vs. 埃德曼降解法
@@ -155,9 +168,9 @@ flowchart TD
 ### 必须掌握的核心概念 (Take-Home Concepts)
 1. **L-型构型主导原则**：除 Gly 外均含手性中心，天然蛋白质统一采用 L-构型；在水溶液中以偶极兼性离子形式存在。
 2. **特殊侧链功能基团**：Proline 为刚性亚氨基酸打破主链构象；Cysteine 巯基氧化交联形成二硫键；Histidine 咪唑基 $pK_a \approx 6.0$ 担当生理通用酸碱催化剂。
-3. **等电点精确计算逻辑**：$pI$ 为净电荷为 0 时的溶液 pH；计算时必须识别使兼性分子处于中性两端的两个解离常数取算术平均值。
+3. **等电点精确计算逻辑**：$`pI`$ 为净电荷为 0 时的溶液 pH；计算时必须识别使兼性分子处于中性两端的两个解离常数取算术平均值。
 4. **第 21 与 22 种稀有编码氨基酸**：硒半胱氨酸 (Sec, UGA 编码) 与吡咯赖氨酸 (Pyl, UAG 编码)，由终止密码子通过特殊 mRNA 二级结构原件反转义招募插入。
-5. **芳香氨基酸紫外吸收指征**：Trp 与 Tyr 在 $280\ \text{nm}$ 有强吸收峰，而核酸主峰在 $260\ \text{nm}$；比值 $A_{260}/A_{280}$ 构成生物大分子纯度质检的金标准。
+5. **芳香氨基酸紫外吸收指征**：Trp 与 Tyr 在 $280\ \text{nm}$ 有强吸收峰，而核酸主峰在 $260\ \text{nm}$；比值 $`A_{260}/A_{280}`$ 构成生物大分子纯度质检的金标准。
 6. **埃德曼降解的划时代意义**：PITC 标记与无水酸环化裂解使得 N-端残基得以逐个剥离而不破坏剩余肽链，使蛋白质一级序列长程自动化化学测序成为现实。
 
 ---
@@ -177,6 +190,6 @@ flowchart TD
 
 2. **在生理中性环境（pH 7.4）下，组氨酸（Histidine）的侧链咪唑基约有多少比例处于质子化带正电状态（已知咪唑基 $pK_a = 6.0$）？从酶促催化机理出发，详述为何组氨酸侧链几乎出现在所有水解酶、异构酶的催化裂隙中，而充当“通用酸碱催化中继”？**
    - *详细机制解析*：
-     1. **平衡比例的定量推导**：根据 Henderson-Hasselbalch 方程：$pH = pK_a + \log \frac{[\text{未质子化咪唑基 } \text{His}]}{[\text{质子化咪唑阳离子 } \text{HisH}^+]}$。代入数值：$7.4 = 6.0 + \log \frac{[\text{His}]}{[\text{HisH}^+]}$，解得 $\log \frac{[\text{His}]}{[\text{HisH}^+]} = 1.4$。因此，$[\text{His}] / [\text{HisH}^+] = 10^{1.4} \approx 25.1$。换算为摩尔百分比：质子化形态 $\text{HisH}^+$ 仅占总量的 $\frac{1}{1 + 25.1} \approx 3.8\%$，而未质子化的游离中性碱形态占约 $96.2\%$。
-     2. **近生理中性的两性转换催化优势**：绝大多数氨基酸的侧链解离常数都极端偏离生理中性（例如羧基 $pK_a \approx 4$，在生理 pH 下近 $100\%$ 处于负电去质子态；赖氨酸氨基 $pK_a \approx 10.5$，近 $100\%$ 处于正电质子化态），它们只能充当单纯的氢键供体或受体。唯独组氨酸咪唑基的 $pK_a$（在蛋白质微环境中可在 $5.5 \sim 7.5$ 之间灵活微调）紧贴生理 pH。这意味着其质子转移的自由能能垒极小（接近零），咪唑环的一个氮原子能够以极高的速率从进攻底物上夺取质子（充当广义碱催化剂，如丝氨酸蛋白酶催化三联体中激活 Ser-195 的羟基），同时另一个质子化的氮原子可以瞬时向过渡态离去基团提供质子（充当广义酸催化剂）。这种无与伦比的极速质子中继摆动能力，使组氨酸成为酶活性中心最高效的催化核心。
+     1. **平衡比例的定量推导**：根据 Henderson-Hasselbalch 方程：$`pH = pK_a + \log \frac{[\text{未质子化咪唑基 } \text{His}]}{[\text{质子化咪唑阳离子 } \text{HisH}^+]}`$。代入数值：$`7.4 = 6.0 + \log \frac{[\text{His}]}{[\text{HisH}^+]}`$，解得 $\log \frac{[\text{His}]}{[\text{HisH}^+]} = 1.4$。因此，$`[\text{His}] / [\text{HisH}^+] = 10^{1.4} \approx 25.1`$。换算为摩尔百分比：质子化形态 $\text{HisH}^+$ 仅占总量的 $\frac{1}{1 + 25.1} \approx 3.8\%$，而未质子化的游离中性碱形态占约 $96.2\%$。
+     2. **近生理中性的两性转换催化优势**：绝大多数氨基酸的侧链解离常数都极端偏离生理中性（例如羧基 $`pK_a \approx 4`$，在生理 pH 下近 $100\%$ 处于负电去质子态；赖氨酸氨基 $`pK_a \approx 10.5`$，近 $100\%$ 处于正电质子化态），它们只能充当单纯的氢键供体或受体。唯独组氨酸咪唑基的 $`pK_a`$（在蛋白质微环境中可在 $5.5 \sim 7.5$ 之间灵活微调）紧贴生理 pH。这意味着其质子转移的自由能能垒极小（接近零），咪唑环的一个氮原子能够以极高的速率从进攻底物上夺取质子（充当广义碱催化剂，如丝氨酸蛋白酶催化三联体中激活 Ser-195 的羟基），同时另一个质子化的氮原子可以瞬时向过渡态离去基团提供质子（充当广义酸催化剂）。这种无与伦比的极速质子中继摆动能力，使组氨酸成为酶活性中心最高效的催化核心。
 
